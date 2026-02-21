@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@openai/agents": "^0.4.14",
+    "@openai/agents-realtime": "^0.4.14",
+    "zod": "^4.3.6"
+  }
+}
